@@ -1,0 +1,17 @@
+{
+  "_doc": "Pre-flight verified mapping (HTTP status checked 2026-05-31). Source: WebFetch on filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index_links.js + per-URL WebFetch. Excluded from final deliverable per spec §12 (prefix underscore).",
+  "verified_at": "2026-05-31",
+  "entries": [
+    {"label": "Accueil",          "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                           "status": 200, "source": "racine"},
+    {"label": "Menu Rapide",      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/index.html",                           "status": 200, "source": "fallback racine (aucun equivalent reel)"},
+    {"label": "Aleatoire",        "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/sitealeatoire/index.html",              "status": 200, "source": "index_links.js"},
+    {"label": "Mes Bannieres",    "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Bannieres_De_Pascal/index.html",    "status": 200, "source": "index_links.js"},
+    {"label": "Musique Pascal",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/La_Musique_Libre/index.html",           "status": 200, "source": "index_links.js"},
+    {"label": "Menu Sociaux",     "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/menusociaux/index.html",                "status": 200, "source": "index_links.js"},
+    {"label": "Mon Arts",         "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Les_Toiles_De_Pascal/index.html",       "status": 200, "source": "index_links.js"},
+    {"label": "Video en ligne",   "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Video_En_Ligne/index.html",             "status": 200, "source": "index_links.js"},
+    {"label": "Clips Video",      "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/clipenligne/index.html",                "status": 200, "source": "index_links.js"},
+    {"label": "Folie De Pascal",  "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Index_De_Folie_De_Pascal/index.html",   "status": 200, "source": "index_links.js"},
+    {"label": "Illution Optique", "url": "https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/300_illusions_Optiques/index.html",     "status": 200, "source": "index_links.js"}
+  ]
+}
